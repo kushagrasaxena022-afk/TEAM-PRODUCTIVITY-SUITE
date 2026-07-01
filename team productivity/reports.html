@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reports</title>
+    <link rel="stylesheet" href="reports.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📊 Reports Dashboard</h1>
+
+        <div class="card">
+            <h2>Task Progress</h2>
+
+            <div class="bar">
+                <div class="fill" id="taskBar"></div>
+            </div>
+
+            <p id="taskText">0%</p>
+        </div>
+
+        <div class="card">
+            <h2>Attendance</h2>
+
+            <div class="bar">
+                <div class="fill" id="attendanceBar"></div>
+            </div>
+
+            <p id="attendanceText">0%</p>
+        </div>
+
+    </div>
+    <button class="back-btn" onclick="goDashboard()">
+    ⬅ Back to Dashboard
+</button>
+
+
+    <script src="reports.js"></script>
+</body>
+</html>
