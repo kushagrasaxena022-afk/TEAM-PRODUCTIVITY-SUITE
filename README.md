@@ -2,7 +2,7 @@
 
 The Team Productivity Suite is a web-based organizational application designed to help manage employee workflows and track team metrics. 
 
-## 🚀 Features
+## 🚀 Features:
 
 * **User Authentication:** Includes an employee login page[cite: 7] and a registration system for creating new accounts[cite: 9]. 
 * **Admin Access:** Pre-configured authentication allows login using the email "admin@gmail.com" and password "1234"[cite: 19].
